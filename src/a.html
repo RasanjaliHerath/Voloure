@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coming Soon</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      overflow: hidden;
+    }
+
+    .glass {
+      background: rgba(255, 255, 255, 0.12);
+      backdrop-filter: blur(20px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .floating {
+      animation: float 6s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0% {
+        transform: translateY(0px);
+      }
+      50% {
+        transform: translateY(-15px);
+      }
+      100% {
+        transform: translateY(0px);
+      }
+    }
+
+    .gradient-text {
+      background: linear-gradient(to right, #ff4d9d, #7c3aed);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+  </style>
+</head>
+
+<body class="bg-black min-h-screen flex items-center justify-center relative">
+
+  <!-- Background Blur Circles -->
+  <div class="absolute top-[-120px] left-[-120px] w-[350px] h-[350px] bg-pink-500 rounded-full blur-3xl opacity-30"></div>
+
+  <div class="absolute bottom-[-120px] right-[-120px] w-[350px] h-[350px] bg-purple-600 rounded-full blur-3xl opacity-30"></div>
+
+  <!-- Main Card -->
+  <div class="glass rounded-[40px] px-8 py-16 md:px-16 max-w-3xl text-center mx-6 shadow-2xl floating">
+
+    <!-- Small Badge -->
+    <div class="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-white/10 text-white text-sm mb-8">
+      ✨ New Experience Arriving Soon
+    </div>
+
+    <!-- Heading -->
+    <h1 class="text-5xl md:text-7xl font-bold text-white leading-tight">
+      Something
+      <span class="gradient-text">Amazing</span>
+      <br />
+      Is Coming
+    </h1>
+
+    <!-- Description -->
+    <p class="text-gray-300 text-lg mt-8 leading-relaxed max-w-2xl mx-auto">
+      We’re crafting a beautiful new experience with fresh designs,
+      smooth interactions, and something truly special.
+    </p>
+
+    <!-- Loader -->
+    <div class="flex justify-center mt-10 gap-3">
+      <span class="w-4 h-4 bg-pink-500 rounded-full animate-bounce"></span>
+      <span class="w-4 h-4 bg-purple-500 rounded-full animate-bounce [animation-delay:0.2s]"></span>
+      <span class="w-4 h-4 bg-white rounded-full animate-bounce [animation-delay:0.4s]"></span>
+    </div>
+
+    <!-- Buttons -->
+    <div class="mt-12 flex flex-col sm:flex-row justify-center gap-5">
+
+      <button class="bg-gradient-to-r from-pink-500 to-purple-600 text-white px-8 py-4 rounded-2xl font-semibold hover:scale-105 transition duration-300 shadow-lg">
+        Launching Soon
+      </button>
+
+      <button class="border border-white/20 text-white px-8 py-4 rounded-2xl font-semibold hover:bg-white/10 transition duration-300">
+        Stay Tuned
+      </button>
+
+    </div>
+
+  </div>
+
+</body>
+</html>
