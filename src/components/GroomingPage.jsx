@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 import { Scissors, Clock, Check, Award, Users, Sparkles } from 'lucide-react';
@@ -32,6 +33,50 @@ const normalizeService = (row) => {
     includes: toIncludesArray(row.benefits),
   };
 };
+=======
+import { useState } from 'react';
+import { motion } from 'framer-motion';
+import { Scissors, Clock, DollarSign, Check, Award, Users, Sparkles } from 'lucide-react';
+
+const services = [
+  {
+    id: 1,
+    name: 'Signature Haircut',
+    description: 'Precision cut tailored to your style and face shape, includes consultation and styling',
+    duration: 45,
+    price: 65,
+    image: 'https://images.unsplash.com/photo-1759134155377-4207d89b39ec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080',
+    includes: ['Style Consultation', 'Precision Cut', 'Wash & Style', 'Hot Towel Finish']
+  },
+  {
+    id: 2,
+    name: 'Royal Shave Experience',
+    description: 'Traditional hot towel shave with premium products for the ultimate grooming ritual',
+    duration: 40,
+    price: 55,
+    image: 'https://images.unsplash.com/photo-1759134248487-e8baaf31e33e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080',
+    includes: ['Hot Towel Treatment', 'Straight Razor Shave', 'Face Massage', 'Premium Aftershave']
+  },
+  {
+    id: 3,
+    name: 'Beard Sculpting',
+    description: 'Expert beard trimming and shaping to maintain your signature look',
+    duration: 30,
+    price: 45,
+    image: 'https://images.unsplash.com/photo-1711639838283-e3e878d1b7c1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080',
+    includes: ['Beard Assessment', 'Precise Trimming', 'Styling & Shaping', 'Beard Oil Treatment']
+  },
+  {
+    id: 4,
+    name: 'Executive Package',
+    description: 'Complete grooming experience combining haircut, shave, and facial treatment',
+    duration: 90,
+    price: 145,
+    image: 'https://images.unsplash.com/photo-1642969707075-71a8b89bce7d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080',
+    includes: ['Signature Haircut', 'Hot Towel Shave', 'Facial Treatment', 'Complimentary Beverage']
+  }
+];
+>>>>>>> a69a8d52ec3859a667f2e97e54c066d318036fea
 
 const features = [
   { icon: Award, title: 'Master Barbers', description: 'Expert craftsmen with years of experience' },
@@ -45,11 +90,15 @@ const timeSlots = [
 ];
 
 export default function GroomingPage() {
+<<<<<<< HEAD
  const [services, setServices] = useState([]);
+=======
+>>>>>>> a69a8d52ec3859a667f2e97e54c066d318036fea
  const [selectedService, setSelectedService] = useState(null);
 const [selectedDate, setSelectedDate] = useState(new Date().toISOString().split('T')[0]);
 const [selectedTime, setSelectedTime] = useState(null);
 
+<<<<<<< HEAD
   useEffect(() => {
     const fetchGrooming = async () => {
       try {
@@ -73,6 +122,8 @@ const [selectedTime, setSelectedTime] = useState(null);
     fetchGrooming();
   }, []);
 
+=======
+>>>>>>> a69a8d52ec3859a667f2e97e54c066d318036fea
   const handleBooking = () => {
     if (selectedService && selectedDate && selectedTime) {
       alert('Grooming appointment confirmed! See you soon.');
@@ -126,9 +177,15 @@ const [selectedTime, setSelectedTime] = useState(null);
                 className={`overflow-hidden cursor-pointer transition-all duration-300 bg-white rounded-3xl shadow-sm ${selectedService === service.id ? 'ring-2 ring-[#a89d9d] shadow-2xl' : 'hover:shadow-xl'}`}
                 onClick={() => setSelectedService(service.id)}
               >
+<<<<<<< HEAD
                 <div className="grid grid-cols-1 md:grid-cols-5 h-full">
                   {/* Image */}
                   <div className="relative h-64 md:h-full md:col-span-2">
+=======
+                <div className="grid grid-cols-1 md:grid-cols-5">
+                  {/* Image */}
+                  <div className="relative aspect-square md:aspect-auto md:col-span-2">
+>>>>>>> a69a8d52ec3859a667f2e97e54c066d318036fea
                     <img src={service.image} alt={service.name} className="w-full h-full object-cover" />
                     {selectedService === service.id && (
                       <div className="absolute top-4 right-4 w-8 h-8 rounded-full bg-[#a89d9d] flex items-center justify-center">
@@ -156,6 +213,7 @@ const [selectedTime, setSelectedTime] = useState(null);
                     <div className="flex items-center justify-between pt-4 border-t border-gray-100 text-sm text-gray-600">
                       <div className="flex items-center gap-4">
                         <div className="flex items-center gap-1"><Clock className="w-4 h-4" /> <span>{service.duration} min</span></div>
+<<<<<<< HEAD
                         <div className="flex items-center gap-1">
                           {service.discountPrice && parseFloat(service.discountPrice) > 0 ? (
                             <div className="flex items-center gap-2">
@@ -166,6 +224,9 @@ const [selectedTime, setSelectedTime] = useState(null);
                             <span>Rs.{service.price}</span>
                           )}
                         </div>
+=======
+                        <div className="flex items-center gap-1"><DollarSign className="w-4 h-4" /> <span>${service.price}</span></div>
+>>>>>>> a69a8d52ec3859a667f2e97e54c066d318036fea
                       </div>
                     </div>
                   </div>
@@ -206,6 +267,7 @@ const [selectedTime, setSelectedTime] = useState(null);
                   <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} className="p-6 bg-white rounded-2xl shadow-lg">
                     <h4 className="font-['Playfair_Display'] text-xl mb-4">Appointment Details</h4>
                     <div className="space-y-2 text-sm mb-6">
+<<<<<<< HEAD
                       {(() => {
                         const selectedSvc = services.find((s) => s.id === selectedService);
                         const displayPrice = selectedSvc?.discountPrice || selectedSvc?.price;
@@ -230,6 +292,12 @@ const [selectedTime, setSelectedTime] = useState(null);
                           </>
                         );
                       })()}
+=======
+                      <div className="flex justify-between"><span className="text-gray-600">Service:</span> <span>{services.find(s => s.id === selectedService)?.name}</span></div>
+                      <div className="flex justify-between"><span className="text-gray-600">Date:</span> <span>{selectedDate}</span></div>
+                      <div className="flex justify-between"><span className="text-gray-600">Time:</span> <span>{selectedTime}</span></div>
+                      <div className="flex justify-between text-lg pt-3 border-t border-gray-200"><span>Total:</span> <span className="font-['Playfair_Display']">${services.find(s => s.id === selectedService)?.price}</span></div>
+>>>>>>> a69a8d52ec3859a667f2e97e54c066d318036fea
                     </div>
                     <button onClick={handleBooking} className="w-full bg-[#a89d9d] hover:bg-[#998d8d] text-white py-6 rounded-full shadow-lg">Confirm Appointment</button>
                   </motion.div>

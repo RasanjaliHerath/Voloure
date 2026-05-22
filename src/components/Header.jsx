@@ -2,7 +2,11 @@ import { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 import { ShoppingBag, Menu, X } from "lucide-react";
 import { useNavigate, useLocation } from "react-router-dom";
+<<<<<<< HEAD
 import logo from "../assets/Voluredi/logo.png"; // or .png depending on your file
+=======
+import logo from "../assets/Voluredi/logoV.webp"; // or .png depending on your file
+>>>>>>> a69a8d52ec3859a667f2e97e54c066d318036fea
 import VolureLogo from "./logo.jsx";
 
 export default function Navbar() {

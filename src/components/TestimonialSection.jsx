@@ -2,17 +2,24 @@
 import { motion } from 'framer-motion';
 import  ImageWithFallback  from './ui/ImageWithFallback';
 import { Star, Quote } from 'lucide-react';
+<<<<<<< HEAD
 import tes1 from '../assets/Voluredi/tes1.webp';
 import tes2 from '../assets/Voluredi/tes2.webp';
 import tes3 from '../assets/Voluredi/tes3.webp';
 
+=======
+>>>>>>> a69a8d52ec3859a667f2e97e54c066d318036fea
 
 const testimonials = [
   {
     id: 1,
     name: 'Sarah Johnson',
     role: 'Beauty Influencer',
+<<<<<<< HEAD
     image: tes1,
+=======
+    image: 'https://images.unsplash.com/photo-1753161023962-665967602405?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxiZWF1dHklMjBjdXN0b21lciUyMGhhcHB5fGVufDF8fHx8MTc2MTQ1MTE4M3ww&ixlib=rb-4.1.0&q=80&w=1080',
+>>>>>>> a69a8d52ec3859a667f2e97e54c066d318036fea
     quote: 'Voluré has completely transformed my skincare routine. The quality is unmatched, and my skin has never looked better.',
     rating: 5
   },
@@ -20,7 +27,11 @@ const testimonials = [
     id: 2,
     name: 'Emily Chen',
     role: 'Spa Enthusiast',
+<<<<<<< HEAD
     image: tes2,
+=======
+    image: 'https://images.unsplash.com/photo-1612833833572-4f2709907bc4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx3b21hbiUyMG5hdHVyYWwlMjBiZWF1dHl8ZW58MXx8fHwxNzYxNTM2MDk3fDA&ixlib=rb-4.1.0&q=80&w=1080',
+>>>>>>> a69a8d52ec3859a667f2e97e54c066d318036fea
     quote: 'The spa experience at Voluré is pure luxury. Every visit feels like a journey to serenity and self-care.',
     rating: 5
   },
@@ -28,7 +39,11 @@ const testimonials = [
     id: 3,
     name: 'Michael Roberts',
     role: 'Professional',
+<<<<<<< HEAD
     image: tes3,
+=======
+    image: 'https://images.unsplash.com/photo-1640876305588-dbdab5869200?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxlbGVnYW50JTIwd29tYW4lMjBwb3J0cmFpdHxlbnwxfHx8fDE3NjE0NjAxMTF8MA&ixlib=rb-4.1.0&q=80&w=1080',
+>>>>>>> a69a8d52ec3859a667f2e97e54c066d318036fea
     quote: 'From grooming services to premium products, Voluré delivers excellence in every detail. Truly world-class.',
     rating: 5
   }

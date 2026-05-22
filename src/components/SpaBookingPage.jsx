@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import { useEffect, useState } from 'react';
 import { motion } from 'framer-motion';
 import { Sparkles, Clock, Check } from 'lucide-react';
@@ -33,17 +34,65 @@ const normalizeService = (row) => {
     benefits: toBenefitsArray(row.benefits),
   };
 };
+=======
+import { useState } from 'react';
+import { motion } from 'framer-motion';
+import { Sparkles, Clock, DollarSign, Check } from 'lucide-react';
+
+const services = [
+  {
+    id: 1,
+    name: 'Signature Facial',
+    description: 'Luxurious 90-minute treatment featuring deep cleansing, exfoliation, and hydration',
+    duration: 90,
+    price: 185,
+    image: 'https://images.unsplash.com/photo-1684014286330-ddbeb4a40c92?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxmYWNpYWwlMjB0cmVhdG1lbnQlMjBza2luY2FyZXxlbnwxfHx8fDE3NjE1MzY1Nzd8MA&ixlib=rb-4.1.0&q=80&w=1080',
+    benefits: ['Deep Cleansing', 'Anti-Aging', 'Hydration Boost', 'Radiant Glow']
+  },
+  {
+    id: 2,
+    name: 'Relaxation Massage',
+    description: 'Full-body aromatherapy massage to release tension and restore balance',
+    duration: 75,
+    price: 165,
+    image: 'https://images.unsplash.com/photo-1559185590-d545a0c5a1dc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzcGElMjB0cmVhdG1lbnQlMjBtYXNzYWdlfGVufDF8fHx8MTc2MTQ3MTM4MXww&ixlib=rb-4.1.0&q=80&w=1080',
+    benefits: ['Stress Relief', 'Muscle Relaxation', 'Improved Circulation', 'Inner Peace']
+  },
+  {
+    id: 3,
+    name: 'Luxury Spa Day',
+    description: 'Complete wellness experience including facial, massage, and body treatment',
+    duration: 180,
+    price: 395,
+    image: 'https://images.unsplash.com/photo-1761470575018-135c213340eb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxsdXh1cnklMjBzcGElMjBpbnRlcmlvcnxlbnwxfHx8fDE3NjE1MTA5NTN8MA&ixlib=rb-4.1.0&q=80&w=1080',
+    benefits: ['Full Spa Experience', 'Complete Rejuvenation', 'Light Refreshments', 'Premium Products']
+  },
+  {
+    id: 4,
+    name: 'Beauty Consultation',
+    description: 'Personalized beauty and skincare consultation with our expert aestheticians',
+    duration: 45,
+    price: 85,
+    image: 'https://images.unsplash.com/photo-1626383137804-ff908d2753a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxiZWF1dHklMjBzYWxvbiUyMGNoYWlyfGVufDF8fHx8MTc2MTUzNjU3N3ww&ixlib=rb-4.1.0&q=80&w=1080',
+    benefits: ['Expert Advice', 'Customized Plan', 'Product Recommendations', 'Skin Analysis']
+  }
+];
+>>>>>>> a69a8d52ec3859a667f2e97e54c066d318036fea
 
 const timeSlots = [
   '9:00 AM', '10:30 AM', '12:00 PM', '1:30 PM', '3:00 PM', '4:30 PM', '6:00 PM'
 ];
 
 export default function SpaBookingPage() {
+<<<<<<< HEAD
   const [services, setServices] = useState([]);
+=======
+>>>>>>> a69a8d52ec3859a667f2e97e54c066d318036fea
   const [selectedService, setSelectedService] = useState(null);
 const [selectedDate, setSelectedDate] = useState(new Date().toISOString().split('T')[0]);
 const [selectedTime, setSelectedTime] = useState(null);
 
+<<<<<<< HEAD
   useEffect(() => {
     const fetchSpaServices = async () => {
       try {
@@ -67,6 +116,8 @@ const [selectedTime, setSelectedTime] = useState(null);
     fetchSpaServices();
   }, []);
 
+=======
+>>>>>>> a69a8d52ec3859a667f2e97e54c066d318036fea
   const handleBooking = () => {
     if (selectedService && selectedDate && selectedTime) {
       alert('Booking confirmed! We look forward to seeing you.');
@@ -98,9 +149,15 @@ const [selectedTime, setSelectedTime] = useState(null);
                 }`}
                 onClick={() => setSelectedService(service.id)}
               >
+<<<<<<< HEAD
                 <div className="grid grid-cols-1 md:grid-cols-2 h-full">
                   {/* Image */}
                   <div className="relative h-64 md:h-full">
+=======
+                <div className="grid grid-cols-1 md:grid-cols-2">
+                  {/* Image */}
+                  <div className="relative aspect-square md:aspect-auto">
+>>>>>>> a69a8d52ec3859a667f2e97e54c066d318036fea
                     <img src={service.image} alt={service.name} className="w-full h-full object-cover" />
                     {selectedService === service.id && (
                       <div className="absolute top-4 right-4 w-8 h-8 rounded-full bg-[#d4a5a5] flex items-center justify-center">
@@ -127,6 +184,7 @@ const [selectedTime, setSelectedTime] = useState(null);
                     <div className="flex items-center justify-between pt-4 border-t border-gray-100 text-sm text-gray-600">
                       <div className="flex items-center gap-4">
                         <div className="flex items-center gap-1"><Clock className="w-4 h-4" /> <span>{service.duration} min</span></div>
+<<<<<<< HEAD
                         <div className="flex items-center gap-1">
                           {service.discountPrice ? (
                             <div className="flex items-center gap-2">
@@ -137,6 +195,9 @@ const [selectedTime, setSelectedTime] = useState(null);
                             <span>Rs.{service.price}</span>
                           )}
                         </div>
+=======
+                        <div className="flex items-center gap-1"><DollarSign className="w-4 h-4" /> <span>${service.price}</span></div>
+>>>>>>> a69a8d52ec3859a667f2e97e54c066d318036fea
                       </div>
                     </div>
                   </div>
@@ -188,6 +249,7 @@ const [selectedTime, setSelectedTime] = useState(null);
                   <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} className="mt-8 p-6 bg-gradient-to-br from-[#f5e6e8] to-[#faf8f7] rounded-2xl">
                     <h4 className="font-['Playfair_Display'] text-xl mb-4">Booking Summary</h4>
                     <div className="space-y-2 text-sm mb-6">
+<<<<<<< HEAD
                       {(() => {
                         const selectedSvc = services.find(s => s.id === selectedService);
                         const displayPrice = selectedSvc?.discountPrice || selectedSvc?.price;
@@ -209,6 +271,12 @@ const [selectedTime, setSelectedTime] = useState(null);
                           </>
                         );
                       })()}
+=======
+                      <div className="flex justify-between"><span className="text-gray-600">Service:</span> <span>{services.find(s => s.id === selectedService)?.name}</span></div>
+                      <div className="flex justify-between"><span className="text-gray-600">Date:</span> <span>{selectedDate}</span></div>
+                      <div className="flex justify-between"><span className="text-gray-600">Time:</span> <span>{selectedTime}</span></div>
+                      <div className="flex justify-between text-lg pt-3 border-t border-gray-200"><span>Total:</span> <span className="font-['Playfair_Display']">${services.find(s => s.id === selectedService)?.price}</span></div>
+>>>>>>> a69a8d52ec3859a667f2e97e54c066d318036fea
                     </div>
                     <button
                       onClick={handleBooking}

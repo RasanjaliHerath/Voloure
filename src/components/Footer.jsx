@@ -8,7 +8,11 @@ const footerLinks = {
     { name: 'Skincare', path: '/shop/skincare' },
     { name: 'Makeup', path: '/shop/makeup' },
     { name: 'Fragrance', path: '/shop/fragrance' },
+<<<<<<< HEAD
     { name: 'Gift Sets', path: '/gifts' },
+=======
+    { name: 'Gift Sets', path: '/shop/gifts' },
+>>>>>>> a69a8d52ec3859a667f2e97e54c066d318036fea
   ],
   experience: [
     { name: 'Book Spa', path: '/spa' },

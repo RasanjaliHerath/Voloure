@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
@@ -14,3 +15,7 @@ If you are developing a production application, we recommend using TypeScript wi
 =======
 # KECT-Consultants_Site_React-
 >>>>>>> af2c77509db0381f13245e138217e052fe6ba334
+=======
+# Voloure
+Voluré is a modern and elegant web application built with React, designed to showcase the world of beauty and personal care. It provides users with a seamless experience to explore luxury salons, spas, cosmetics, and grooming services through a visually rich and responsive interface.
+>>>>>>> a69a8d52ec3859a667f2e97e54c066d318036fea

@@ -25,7 +25,11 @@ const services = [
     features: ['Luxury Skincare', 'Premium Makeup', 'Fragrance Collection', 'Beauty Tools'],
     color: '#c9b8d3',
     gradient: 'from-[#ede8f5] to-[#c9b8d3]/20',
+<<<<<<< HEAD
     page: '/cosmetics'
+=======
+    page: '/shop'
+>>>>>>> a69a8d52ec3859a667f2e97e54c066d318036fea
   },
   {
     id: 'grooming',

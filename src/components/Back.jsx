@@ -1,5 +1,9 @@
 import { useEffect, useState } from "react";
+<<<<<<< HEAD
 import aromaImg from "../assets/voluredi/back.png"; // adjust path if needed
+=======
+import aromaImg from "../assets/aroma.webp"; // adjust path if needed
+>>>>>>> a69a8d52ec3859a667f2e97e54c066d318036fea
 
 const BackToTop = () => {
   const [visible, setVisible] = useState(false);

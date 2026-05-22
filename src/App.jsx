@@ -2,9 +2,12 @@ import { BrowserRouter, Route, Routes, useLocation } from "react-router-dom";
 import Advertisebar from "./components/Advertisebar.jsx";
 import { useState } from "react";
 import BackgroundEffect from "./components/BackgroundEffect";
+<<<<<<< HEAD
 import AddService from "./Admin/AdminService";
 import AdminProducts from "./Admin/AdminProducts";
 import AdminGifts from "./Admin/AdminGifts";
+=======
+>>>>>>> a69a8d52ec3859a667f2e97e54c066d318036fea
 
 import ContactFormAndMap from "./components/Contact/ContactFormAndMap.jsx";
 import Header from "./components/Header.jsx";
@@ -25,16 +28,29 @@ import Contact from "./pages/contactpage.jsx";
 
 import AdminLogin from "./Admin/AdminLogin";
 import AdminSignup from "./Admin/AdminSignup";
+<<<<<<< HEAD
 import AdminDashboard from "./Admin/AdminDashboard.jsx";
 
 
+=======
+import AdminAuth from "./Admin/AdminAuth";
+
+
+
+import Events from "./pages/Events.jsx";
+import Booking from "./components/Booking.jsx";
+
+>>>>>>> a69a8d52ec3859a667f2e97e54c066d318036fea
 import Services from "./pages/Services.jsx";
 import FixedLogo from "./components/FixedLogo";
 import ShopPage from "./pages/shop.jsx";
 import GroomingPage from "./components/GroomingPage.jsx";
 import SpaBookingPage from "./components/SpaBookingPage.jsx";
+<<<<<<< HEAD
 import CosmeticRetailPage from "./components/CosmaticRetailPage.jsx";
 import GiftSetPage from "./components/GiftSetPage.jsx";
+=======
+>>>>>>> a69a8d52ec3859a667f2e97e54c066d318036fea
 import Categories from "./components/categories.jsx";
 import ProdcutShowcase from "./components/ProductShowcase.jsx";
 
@@ -61,11 +77,24 @@ function AppContent() {
         <Route path="/shop" element={<ShopPage />} />
         <Route path="/grooming" element={<GroomingPage />} />
         <Route path="/spa" element={<SpaBookingPage />} />
+<<<<<<< HEAD
         <Route path="/cosmetics" element={<CosmeticRetailPage />} />
         <Route path="/categories" element={<Categories />} />
         <Route path="/productshowcase" element={<ProdcutShowcase />} />
         <Route path="/gifts" element={<GiftSetPage />} />
         <Route path="/contact" element={<Contact />} />
+=======
+        <Route path="/categories" element={<Categories />} />
+        <Route path="/productshowcase" element={<ProdcutShowcase />} />
+
+
+
+
+        <Route path="/contact" element={<Contact />} />
+        
+        <Route path="/moments" element={<Events />} />
+        <Route path="/booking" element={<Booking />} />
+>>>>>>> a69a8d52ec3859a667f2e97e54c066d318036fea
         <Route path="/contactFormAndMap" element={<ContactFormAndMap />} />
         <Route path="/accessibility" element={<Accessibility />} />
         <Route path="/terms-of-service" element={<TermsOfService />} />
@@ -74,6 +103,7 @@ function AppContent() {
 
         {/* ✅ Admin Routes */}
         <Route path="/admin/signin" element={<AdminLogin setToken={setToken} />} />
+<<<<<<< HEAD
         <Route path="/admin/auth" element={<AdminLogin setToken={setToken} />} />
         <Route path="/admin/signup" element={<AdminSignup />} />
         <Route
@@ -91,6 +121,12 @@ function AppContent() {
         <Route
           path="/admin/gifts"
           element={token ? <AdminGifts /> : <AdminLogin setToken={setToken} />}
+=======
+        <Route path="/admin/signup" element={<AdminSignup />} />
+        <Route
+          path="/admin/auth"
+          element={token ? <AdminAuth /> : <AdminLogin setToken={setToken} />}
+>>>>>>> a69a8d52ec3859a667f2e97e54c066d318036fea
         />
       </Routes>
 

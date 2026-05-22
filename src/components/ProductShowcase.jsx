@@ -1,10 +1,13 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ShoppingCart, Star, Calendar } from 'lucide-react';
+<<<<<<< HEAD
 import radiant from '../assets/Voluredi/radiant.webp';
 import perfume from '../assets/Voluredi/perfume.webp';
 import makeup from '../assets/Voluredi/makeup.webp';
 
+=======
+>>>>>>> a69a8d52ec3859a667f2e97e54c066d318036fea
 
 const products = [
   {
@@ -14,7 +17,11 @@ const products = [
     price: 125,
     rating: 4.9,
     reviews: 324,
+<<<<<<< HEAD
     image: radiant,
+=======
+    image: 'https://images.unsplash.com/photo-1630398777649-cdfc7c5e8a24?auto=format&fit=crop&w=1080&q=80',
+>>>>>>> a69a8d52ec3859a667f2e97e54c066d318036fea
   },
   {
     id: 2,
@@ -23,7 +30,11 @@ const products = [
     price: 195,
     rating: 5.0,
     reviews: 567,
+<<<<<<< HEAD
     image: perfume,
+=======
+    image: 'https://images.unsplash.com/photo-1713999327513-1f45210c47ce?auto=format&fit=crop&w=1080&q=80',
+>>>>>>> a69a8d52ec3859a667f2e97e54c066d318036fea
   },
   {
     id: 3,
@@ -32,7 +43,11 @@ const products = [
     price: 285,
     rating: 4.8,
     reviews: 892,
+<<<<<<< HEAD
     image: makeup,
+=======
+    image: 'https://images.unsplash.com/photo-1623922716483-0257778096cb?auto=format&fit=crop&w=1080&q=80',
+>>>>>>> a69a8d52ec3859a667f2e97e54c066d318036fea
   },
 ];
 

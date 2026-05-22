@@ -1,30 +1,51 @@
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { Sparkles, ShoppingBag, Scissors } from 'lucide-react';
+<<<<<<< HEAD
 import spa from '../assets/Voluredi/spa.webp';
 import cosmatic from '../assets/Voluredi/cosmatic.webp';
 import barber from '../assets/Voluredi/barber.webp';
+=======
+>>>>>>> a69a8d52ec3859a667f2e97e54c066d318036fea
 
 const categories = [
   {
     title: 'Beauty Salons & Spas',
     description: 'Indulge in our luxurious spa experiences',
     icon: Sparkles,
+<<<<<<< HEAD
     image:spa,  
+=======
+    image:
+      'https://images.unsplash.com/photo-1716893933701-73d59789bba7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxiZWF1dHklMjBzcGElMjBzZXJlbmV8ZW58MXx8fHwxNzYxNTM2MDk0fDA&ixlib=rb-4.1.0&q=80&w=1080',
+    gradient: 'from-[#f5e6e8]/90 to-[#d4a5a5]/90',
+>>>>>>> a69a8d52ec3859a667f2e97e54c066d318036fea
     path: '/spa',
   },
   {
     title: 'Cosmetics Retail',
     description: 'Premium beauty products curated for you',
     icon: ShoppingBag,
+<<<<<<< HEAD
     image:cosmatic,
+=======
+    image:
+      'https://images.unsplash.com/photo-1654973433534-1238e06f6b38?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjb3NtZXRpY3MlMjBtYWtldXAlMjBsdXh1cnl8ZW58MXx8fHwxNzYxNTM2MDk0fDA&ixlib=rb-4.1.0&q=80&w=1080',
+    gradient: 'from-[#c9b8d3]/90 to-[#d4a5a5]/90',
+>>>>>>> a69a8d52ec3859a667f2e97e54c066d318036fea
     path: '/shop',
   },
   {
     title: 'Barbershops & Grooming',
     description: 'Refined grooming for the modern gentleman',
     icon: Scissors,
+<<<<<<< HEAD
     image:barber,
+=======
+    image:
+      'https://images.unsplash.com/photo-1662125502527-bb106378d560?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxiYXJiZXIlMjBncm9vbWluZyUyMGVsZWdhbnR8ZW58MXx8fHwxNzYxNTM2MDk1fDA&ixlib=rb-4.1.0&q=80&w=1080',
+    gradient: 'from-[#e8d5d0]/90 to-[#d4a5a5]/90',
+>>>>>>> a69a8d52ec3859a667f2e97e54c066d318036fea
     path: '/grooming',
   },
 ];
